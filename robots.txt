@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://cr7nhjjh7d-maker.github.io/meal-decision-calc/sitemap.xml

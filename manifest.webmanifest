@@ -1,0 +1,19 @@
+{
+ "name": "배달 vs 집밥 결정기",
+ "short_name": "배달 vs 집밥",
+ "description": "배달비·시간값까지 넣은 한 끼 실제 비용 비교, 손익분기 시급, 월·연 절약액과 냉장고 재료로 10초 메뉴 추천. 모든 계산은 기기 안에서, 로그인 없음.",
+ "lang": "ko",
+ "dir": "ltr",
+ "start_url": "./",
+ "scope": "./",
+ "display": "standalone",
+ "orientation": "portrait",
+ "background_color": "#F6EFE2",
+ "theme_color": "#C8411F",
+ "categories": ["food", "finance", "utilities", "lifestyle"],
+ "icons": [
+  { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+  { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+  { "src": "icons/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+ ]
+}
