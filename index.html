@@ -529,6 +529,10 @@ a:focus-visible, button:focus-visible, input:focus-visible, label:focus-within {
   .metric b { font-size: 12px; }
   .ing { font-size: 12px; }
 }
+/* 결과 화면 하단 응원 1줄 (2026-12-19) */
+.cheer { margin: 16px 2px 2px; padding: 12px 14px; border-radius: 14px; border: 1px solid var(--line);
+  background: var(--accent-soft); color: var(--ink); font-size: 13.5px; line-height: 1.6; font-weight: 600;
+  text-align: center; word-break: keep-all; overflow-wrap: anywhere; }
 @media (prefers-reduced-motion: reduce) {
   * { animation-duration: .001s !important; transition-duration: .001s !important; }
   html { scroll-behavior: auto; }
@@ -1138,6 +1142,8 @@ html[data-pu] #puAsOf .pu-asof-ic{ font-size:12px; line-height:1; }
         <p class="save-note" id="saveNote"></p>
       </div>
 
+      <p class="cheer" data-i18n="cheer"></p>
+
       <div class="actcard" id="toolCard">
         <h3 class="h3" data-i18n="tool.title"></h3>
         <div class="actgrid">
@@ -1291,6 +1297,7 @@ I18N.ko = {
   sub: '한 끼 진짜 비용 + 10초 메뉴 추천',
   navAria: '화면 탭',
   tab: { compare: '비교', menu: '메뉴', guide: '기준' },
+  cheer: '한 끼 고민에 시간을 다 쓰지 않아도 돼요. 지금 계산한 대로 한 가지를 골라 보세요.',
 
   cmp: {
     kicker: '한 끼 총비용 비교 · 돈 + 시간값',
@@ -1559,6 +1566,7 @@ I18N.en = {
   sub: 'Real cost per meal + 10-second menu pick',
   navAria: 'Screen tabs',
   tab: { compare: 'Compare', menu: 'Menu', guide: 'Basics' },
+  cheer: 'You do not have to spend long on one meal. Pick one of the options you just compared.',
 
   cmp: {
     kicker: 'Cost per meal · money + time value',
@@ -1827,6 +1835,7 @@ I18N.ja = {
   sub: '1食の本当のコスト＋10秒メニュー提案',
   navAria: '画面タブ',
   tab: { compare: '比較', menu: 'メニュー', guide: '基準' },
+  cheer: '一食のことでずっと悩まなくて大丈夫。今比べた中から一つ選んでみましょう。',
 
   cmp: {
     kicker: '1食の総コスト比較 · お金＋時間価値',
@@ -2095,6 +2104,7 @@ I18N.zh = {
   sub: '一餐真实成本 + 10秒菜单推荐',
   navAria: '屏幕标签',
   tab: { compare: '对比', menu: '菜单', guide: '基准' },
+  cheer: '不用为一顿饭纠结太久。就在刚才比较的结果里选一个吧。',
 
   cmp: {
     kicker: '一餐总成本对比 · 钱 + 时间成本',
