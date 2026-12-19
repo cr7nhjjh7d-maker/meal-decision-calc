@@ -1,6 +1,6 @@
 /* Service Worker — 배달 vs 집밥 결정기 (같은 출처 정적 파일만 캐시, 외부 요청 없음) */
 'use strict';
-var VERSION = 'mdc-pwa-20261219b';
+var VERSION = 'mdc-pwa-20261220a';
 var PRECACHE = ['./', './index.html', './manifest.webmanifest', './icons/icon-192.png', './icons/icon-512.png', './og-image.png'];
 
 self.addEventListener('install', function (e) {
