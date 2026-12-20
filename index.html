@@ -1141,6 +1141,7 @@ html[data-pu] #puAsOf .pu-asof-ic{ font-size:12px; line-height:1; }
           <div class="chiprow quick">
             <button type="button" class="qv" data-quick="wage" data-val="0">0</button>
             <button type="button" class="qv" data-quick="wage" data-val="10320">10,320</button>
+            <button type="button" class="qv" data-quick="wage" data-val="10700">10,700</button>
             <button type="button" class="qv" data-quick="wage" data-val="15000">15,000</button>
             <button type="button" class="qv" data-quick="wage" data-val="25000">25,000</button>
           </div>
@@ -1374,7 +1375,7 @@ I18N.ko = {
     fCook: '조리 시간',
     fClean: '설거지·정리 시간',
     fWage: '내 시간 가치(시급)',
-    fWageHelp: '기본값은 2026년 최저임금 시간급 10,320원(고용노동부 고시)입니다. 0이면 시간값 없이 돈만 비교해요.',
+    fWageHelp: '기본값은 2026년 최저임금 시간급 10,320원(고용노동부 고시)입니다. 2027년 1월 1일부터는 시간급 10,700원(고시 제2026-60호·월 환산 2,236,300원)이에요. 0이면 시간값 없이 돈만 비교해요.',
     fPerWeek: '배달 → 집밥 전환 횟수',
     unitWon: '원',
     unitMin: '분',
@@ -1526,8 +1527,8 @@ I18N.ko = {
     r5a: '조리 + 설거지 시간',
     r5b: '25분 + 8분',
     r6a: '내 시간 가치(시급)',
-    r6b: '10,320원 (2026년 최저임금)',
-    assumeNote: '가격·배달비·최소주문금액은 지역·매장·시간대·앱 할인에 따라 달라집니다. 기본값은 1인 가구의 흔한 값을 어림한 출발점이니 내 상황으로 바꿔 보세요. 최저임금은 고용노동부 고시 제2025-47호(2025.8.5. 공고)의 2026년 시간급 10,320원을 따랐습니다.',
+    r6b: '10,320원 (2026년 최저임금 · 2027년 10,700원)',
+    assumeNote: '가격·배달비·최소주문금액은 지역·매장·시간대·앱 할인에 따라 달라집니다. 기본값은 1인 가구의 흔한 값을 어림한 출발점이니 내 상황으로 바꿔 보세요. 최저임금은 고용노동부 고시 제2025-47호(2025.8.5. 공고)의 2026년 시간급 10,320원을 따랐고, 2027년 1월 1일부터는 고용노동부 고시 제2026-60호(2026.8.5. 고시)의 시간급 10,700원이 적용됩니다.',
     tipTitle: '아끼는 팁 5가지',
     tip1: '밥을 미리 2~3공기 지어두면 계란밥·볶음밥·덮밥이 5~12분 요리로 바뀝니다.',
     tip2: '배달 최소주문을 맞추려 사이드·음료를 더 담기 전에, 추가 메뉴까지 합친 한 끼 단가를 먼저 확인하세요.',
@@ -1644,7 +1645,7 @@ I18N.en = {
     fCook: 'Cooking time',
     fClean: 'Dishwashing · clean-up',
     fWage: 'My time value (hourly)',
-    fWageHelp: 'Default is the 2026 minimum hourly wage of 10,320 KRW (MOEL notice). Set 0 to compare money only, without time value.',
+    fWageHelp: 'Default is the 2026 minimum hourly wage of 10,320 KRW (MOEL notice). From 1 Jan 2027 the minimum is 10,700 KRW/hr (Notice No. 2026-60, 2,236,300 KRW/month). Set 0 to compare money only, without time value.',
     fPerWeek: 'Delivery → home cooking swaps',
     unitWon: 'KRW',
     unitMin: 'min',
@@ -1796,8 +1797,8 @@ I18N.en = {
     r5a: 'Cooking + dishwashing',
     r5b: '25 min + 8 min',
     r6a: 'My time value (hourly)',
-    r6b: '10,320 KRW (2026 minimum wage)',
-    assumeNote: 'Prices, delivery fees and minimum-order amounts vary by region, store, time of day and app discounts. The defaults are only a starting estimate for a one-person household — change them to your situation. The minimum wage follows Ministry of Employment and Labor notice No. 2025-47 (announced 5 Aug 2025): 10,320 KRW per hour for 2026.',
+    r6b: '10,320 KRW (2026 minimum wage · 10,700 from 2027)',
+    assumeNote: 'Prices, delivery fees and minimum-order amounts vary by region, store, time of day and app discounts. The defaults are only a starting estimate for a one-person household — change them to your situation. The minimum wage follows Ministry of Employment and Labor notice No. 2025-47 (announced 5 Aug 2025): 10,320 KRW per hour for 2026; from 1 Jan 2027, notice No. 2026-60 sets it at 10,700 KRW per hour.',
     tipTitle: '5 saving tips',
     tip1: 'Cook 2–3 portions of rice ahead and egg rice, fried rice or rice bowls become 5–12 minute meals.',
     tip2: 'Before adding sides or drinks to hit a delivery minimum, check the per-meal price including the extra items.',
@@ -1914,7 +1915,7 @@ I18N.ja = {
     fCook: '調理時間',
     fClean: '食器洗い・片付け時間',
     fWage: '自分の時間価値（時給）',
-    fWageHelp: '初期値は2026年の最低賃金 時給10,320ウォン（雇用労働部告示）です。0なら時間価値なしでお金だけ比べます。',
+    fWageHelp: '初期値は2026年の最低賃金 時給10,320ウォン（雇用労働部告示）です。2027年1月1日からは時給10,700ウォン（告示第2026-60号・月換算2,236,300ウォン）です。0なら時間価値なしでお金だけ比べます。',
     fPerWeek: '宅配 → 自炊に替える回数',
     unitWon: 'ウォン',
     unitMin: '分',
@@ -2066,8 +2067,8 @@ I18N.ja = {
     r5a: '調理 ＋ 食器洗い',
     r5b: '25分 ＋ 8分',
     r6a: '自分の時間価値（時給）',
-    r6b: '10,320ウォン（2026年最低賃金）',
-    assumeNote: '価格・配達料・最小注文額は地域・店舗・時間帯・アプリの割引によって変わります。初期値は一人暮らしでよくある値を概算した出発点ですので、自分の状況に合わせて変えてください。最低賃金は雇用労働部告示第2025-47号（2025年8月5日告示）の2026年時間給10,320ウォンに従いました。',
+    r6b: '10,320ウォン（2026年最低賃金・2027年は10,700ウォン）',
+    assumeNote: '価格・配達料・最小注文額は地域・店舗・時間帯・アプリの割引によって変わります。初期値は一人暮らしでよくある値を概算した出発点ですので、自分の状況に合わせて変えてください。最低賃金は雇用労働部告示第2025-47号（2025年8月5日告示）の2026年時間給10,320ウォンに従い、2027年1月1日からは告示第2026-60号（2026年8月5日告示）の時間給10,700ウォンが適用されます。',
     tipTitle: '節約のコツ5つ',
     tip1: 'ご飯を2〜3杯分先に炊いておくと、卵ご飯・チャーハン・丼が5〜12分の料理になります。',
     tip2: '宅配の最小注文に合わせてサイドや飲み物を足す前に、追加メニュー込みの1食単価を先に確認しましょう。',
@@ -2184,7 +2185,7 @@ I18N.zh = {
     fCook: '烹饪时间',
     fClean: '洗碗·收拾时间',
     fWage: '我的时间价值（时薪）',
-    fWageHelp: '默认值为2026年最低时薪 10,320韩元（雇佣劳动部公告）。填 0 则不计时间成本，只比较钱。',
+    fWageHelp: '默认值为2026年最低时薪 10,320韩元（雇佣劳动部公告）。自2027年1月1日起为每小时10,700韩元（第2026-60号公告·月换算2,236,300韩元）。填 0 则不计时间成本，只比较钱。',
     fPerWeek: '外卖 → 在家做饭 替换次数',
     unitWon: '韩元',
     unitMin: '分钟',
@@ -2336,8 +2337,8 @@ I18N.zh = {
     r5a: '烹饪 + 洗碗时间',
     r5b: '25分钟 + 8分钟',
     r6a: '我的时间价值（时薪）',
-    r6b: '10,320韩元（2026年最低工资）',
-    assumeNote: '价格、配送费、起送金额会因地区、店铺、时段和 App 优惠而不同。默认值只是单人家庭常见价格的估算起点，请改成你的实际情况。最低工资依据雇佣劳动部第2025-47号公告（2025年8月5日公告）的2026年时薪 10,320韩元。',
+    r6b: '10,320韩元（2026年最低工资·2027年为10,700韩元）',
+    assumeNote: '价格、配送费、起送金额会因地区、店铺、时段和 App 优惠而不同。默认值只是单人家庭常见价格的估算起点，请改成你的实际情况。最低工资依据雇佣劳动部第2025-47号公告（2025年8月5日公告）的2026年时薪 10,320韩元；自2027年1月1日起适用第2026-60号公告（2026年8月5日公告）的时薪 10,700韩元。',
     tipTitle: '5个省钱技巧',
     tip1: '提前煮好 2~3 碗米饭，鸡蛋饭、炒饭、盖饭就变成 5~12 分钟的料理。',
     tip2: '为了凑外卖起送价而加配菜、饮料之前，先算一下加上加购后的一餐单价。',
@@ -2405,11 +2406,12 @@ I18N.zh = {
    배달 vs 집밥 결정기 — 데이터 (기준일 2026-12-18)
    · 기본값은 1인 가구의 흔한 값을 어림한 출발점(모두 수정 가능)
    · 기본 시급 10,320원 = 2026년 최저임금 시간급(고용노동부 고시 제2025-47호)
+   · 2027년 최저임금 시간급 10,700원(고용노동부 고시 제2026-60호, 2027.1.1~12.31) · 빠른 선택 버튼 10,700
    · 메뉴·재료비는 참고용 추정치이며 실제 가격과 다를 수 있음
    ============================================================ */
 var MDC_DATA = {
   ASOF: '2026-12-18',
-  WAGE_REF: { value: 10320, note: '2026 최저임금' },
+  WAGE_REF: { value: 10320, note: '2026 최저임금', nextValue: 10700, nextNote: '2027 최저임금' },
 
   DEFAULT_COMPARE: {
     delivery: { price: 12000, fee: 3000, extra: 0, wait: 20 },
@@ -5162,6 +5164,33 @@ window.PU_CFG={"app": "mdc", "asOf": "2026-12-18", "sepia": true, "hide": [], "n
         en: ['result', 'copy result', 'docs', 'guide', 'reset all'],
         ja: ['結果', '結果をコピー', '書類', '案内', '全リセット'],
         zh: ['结果', '复制结果', '材料', '指南', '全部重置']
+      }
+    },
+    'parttime-pay-checker': {
+      mount: '#main', primary: ['#btnCalc'], copy: ['#btnCopy'],
+      reset: { steps: ['#btnReset', '#cfYes'] },
+      fields: [
+        { w: ['시급', '임금', 'wage', 'hourly', '時給', '时薪'], sel: '#f_wage' },
+        { w: ['하루', '1일', '일일', 'daily', 'perday', 'per day', '一日', '每天', '每日'], sel: '#f_daily' },
+        { w: ['주근무일', '근무일수', '주일수', 'days', 'daysaweek', '週日数', '每周天数'], sel: '#f_days' },
+        { w: ['연장근로', '연장', '초과근로', 'overtime', '残業', '加班'], sel: '#f_ot' },
+        { w: ['야간', 'night', '夜間', '夜间'], sel: '#f_night' },
+        { w: ['휴일근로', '휴일', 'holidaywork', '休日勤務', '休日工作', '节假日'], sel: '#f_holw' },
+        { w: ['식대', 'meal', '食事代', '餐费'], sel: '#f_meal' },
+        { w: ['기타수당', '수당', 'allowance', '手当', '津贴'], sel: '#f_other' },
+        { w: ['소득세', '세금', 'incometax', '所得税', '税金'], sel: '#f_tax' }
+      ],
+      syn: [
+        { w: ['계산', '급여계산', 'calc', 'calculate', '計算', '计算'], sel: '.tab[data-tab="calc"]' },
+        { w: ['비교', 'compare', '比較', '比较'], sel: '.tab[data-tab="compare"]' },
+        { w: ['확인', '체크', '체크리스트', 'check', 'checklist', '確認', 'チェック', '清单', '确认'], sel: '.tab[data-tab="check"]' },
+        { w: ['기준', '안내', 'guide', 'reference', '基準', '案内', '标准', '指南'], sel: '.tab[data-tab="guide"]' }
+      ],
+      ex: {
+        ko: ['결과 확인하기', '비교', '체크리스트', '기준', '시급 10320', '전체 초기화'],
+        en: ['see result', 'compare', 'checklist', 'guide', 'wage 10320', 'reset all'],
+        ja: ['結果を見る', '比較', 'チェックリスト', '基準', '時給 10320', '全リセット'],
+        zh: ['查看结果', '比较', '清单', '标准', '时薪 10320', '全部重置']
       }
     },
     'used-trade-guard': {
